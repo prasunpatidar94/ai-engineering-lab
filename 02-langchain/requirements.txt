@@ -1,0 +1,82 @@
+# ==========================================
+# LANGCHAIN CORE
+# ==========================================
+langchain
+langchain-core
+langchain-classic
+langchain-community
+langchain-experimental
+
+# ==========================================
+# DOCUMENT LOADERS
+# ==========================================
+pypdf
+beautifulsoup4
+requests
+
+# ==========================================
+# OPENAI
+# ==========================================
+langchain-openai
+openai
+
+# ==========================================
+# ENVIRONMENT VARIABLES
+# ==========================================
+python-dotenv
+
+# ==========================================
+# ANTHROPIC / CLAUDE
+# ==========================================
+anthropic
+langchain-anthropic
+
+# ==========================================
+# GOOGLE GEMINI
+# ==========================================
+google-genai
+langchain-google-genai
+
+# ==========================================
+# HUGGING FACE
+# ==========================================
+langchain-huggingface
+huggingface-hub
+transformers
+sentence-transformers
+
+# ==========================================
+# VOYAGE AI / EMBEDDINGS
+# ==========================================
+langchain-voyageai
+scikit-learn
+
+# ==========================================
+# VECTOR DATABASES
+# ==========================================
+chromadb
+langchain-chroma
+tiktoken
+
+# ==========================================
+# RAG / YOUTUBE
+# ==========================================
+youtube-transcript-api
+
+# ==========================================
+# UI / DATA VALIDATION
+# ==========================================
+streamlit
+pydantic
+email-validator
+grandalf
+
+# ==========================================
+# ZSTANDARD
+# ==========================================
+# zstandard
+
+# # # pip install -U  langchain-core langchain-huggingface
+# # # Key  manegment  file :
+# # # https://platform.openai.com/
+# # # with Sunpatidar94@gmail.com

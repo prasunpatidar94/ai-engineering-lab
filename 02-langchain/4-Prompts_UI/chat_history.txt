@@ -1,0 +1,4 @@
+SystemMessage(content='you are the helpful assistant')
+AIMessage(content='Hello! How can I help you today?')
+AIMessage(content="**19** is bigger than 0.On a number line, 19 is 19 units to the right of 0, so it's greater: 19 > 0.")
+HumanMessage(content='then add 10 in bigger number ')
